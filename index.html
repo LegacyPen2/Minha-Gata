@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#240711">
+<title>Para Ana Kelly ❤️</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+  min-height:100vh;overflow-x:hidden;color:#fff0f2;
+  background:linear-gradient(145deg,#180609,#490d1d,#170509);
+  font-family:Georgia,serif;
+}
+.container{
+  width:min(90%,650px);margin:28px auto;padding:30px 22px;
+  text-align:center;background:rgba(255,255,255,.06);
+  border:1px solid rgba(255,180,190,.2);border-radius:25px;
+  box-shadow:0 10px 40px #0008;animation:aparecer 1.2s ease;
+}
+h1{color:#ffb3c1;font-size:35px;margin-bottom:12px}
+.subtitulo{color:#e8b6bd;font-size:16px;margin-bottom:25px;font-style:italic}
+.foto{
+  width:100%;max-width:330px;height:390px;object-fit:cover;
+  border-radius:20px;border:3px solid #a83b53;
+  box-shadow:0 0 25px #c52b5060;margin-bottom:25px;
+}
+h2{color:#ffb3c1;margin:15px 0;font-size:25px}
+.texto{font-size:17px;line-height:1.9;color:#ffe5e9;text-align:justify}
+.texto p{margin-bottom:17px}
+button,.youtube-link{
+  display:inline-block;margin-top:22px;padding:14px 25px;border:0;
+  border-radius:30px;background:#a91e3c;color:white;font-size:16px;
+  text-decoration:none;cursor:pointer;transition:.25s;
+  box-shadow:0 5px 20px #0005;font-family:Arial,sans-serif
+}
+button:hover,.youtube-link:hover{background:#d52d54;transform:scale(1.04)}
+#inicio{
+  position:fixed;inset:0;z-index:10;
+  background:linear-gradient(145deg,#180609,#650e27);
+  display:flex;align-items:center;justify-content:center;
+  text-align:center;padding:25px;
+}
+#inicio .intro{max-width:430px;animation:aparecer 1.2s ease}
+#inicio p{color:#f4cbd2;line-height:1.7;font-size:17px}
+#inicio h1{font-size:36px}
+#player{position:fixed;width:1px;height:1px;left:-10px;top:-10px;overflow:hidden}
+#music-status{display:none;margin:16px auto 0;color:#ffc0cc;font:14px Arial,sans-serif}
+#surpresa{display:none;margin-top:25px;color:#ffbdca;font-size:21px;line-height:1.8;animation:aparecer 1.2s ease}
+.rodape{margin-top:35px;color:#d99aa6;font-size:14px;line-height:1.8}
+.coracao{
+  position:fixed;bottom:-30px;color:#ff5477;font-size:20px;
+  animation:subir linear forwards;pointer-events:none;z-index:5
+}
+@keyframes subir{to{transform:translateY(-110vh) rotate(360deg);opacity:0}}
+@keyframes aparecer{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:480px){
+ .container{margin:18px auto;padding:25px 17px}
+ h1{font-size:29px}.foto{height:350px}.texto{font-size:16px}
+}
+</style>
+</head>
+<body>
+
+<div id="inicio">
+  <div class="intro">
+    <h1>❤️ Ana Kelly ❤️</h1>
+    <p>Preparei uma surpresa especial para você.<br>
+    Coloquei um pouquinho de carinho em cada detalhe...</p>
+    <button onclick="abrirSurpresa()">Abrir minha surpresa 💌</button>
+    <p style="font-size:13px;margin-top:18px">A música começa quando você tocar no botão.</p>
+  </div>
+</div>
+
+<div id="player" aria-hidden="true"></div>
+
+<main class="container">
+  <h1>Para Ana Kelly ❤️</h1>
+  <div class="subtitulo">Algumas pessoas chegam e tornam o dia mais bonito...</div>
+
+  <img src="foto.jpg" class="foto" alt="Foto de Ana Kelly">
+
+  <h2>Um carinho para você ❤️</h2>
+
+  <div class="texto">
+    <p>Engraçado como algumas pessoas aparecem na nossa vida sem avisar e, mesmo em tão pouco tempo, conseguem despertar uma vontade de conhecer cada detalhe delas.</p>
+
+    <p>Ainda estou te conhecendo, mas já descobri algumas coisinhas que tornam você interessante. Seu jeito, seus gostos, essa sua paixão por cozinhar, jogar truco, cuidar das unhas, ouvir música e assistir suas coisas...</p>
+
+    <p>E sabe de uma coisa? Acho bonito conhecer alguém assim, com seus próprios gostos, suas manias e seu jeitinho de ser.</p>
+
+    <p>Talvez eu esteja sendo um pouquinho apressado quando te chamo de amor ou de vida, mas é que às vezes o carinho aparece antes mesmo de a gente perceber. E não é preciso muito tempo para querer fazer alguém sorrir.</p>
+
+    <p>Não sei o que o futuro reserva, nem quero apressar nada. Quero apenas ter a oportunidade de conhecer você melhor, descobrir suas músicas favoritas, ouvir suas histórias, quem sabe experimentar alguma coisa que você cozinhe e até perder algumas partidas de truco para você.</p>
+
+    <p>Por enquanto, só quero que saiba que gostei de te conhecer e que espero que esse seja apenas o começo de algo muito bonito.</p>
+  </div>
+
+  <button onclick="revelar()">Tenho mais uma coisa para te dizer ❤️</button>
+
+  <div id="surpresa">
+    Você ainda é uma descoberta, mas já é uma descoberta que eu quero continuar fazendo.
+    <br><br>Com carinho, meu amor. ❤️
+  </div>
+
+  <div id="music-status">♫ Pra Você Guardei o Amor — Nando Reis e Ana Cañas</div>
+  <a class="youtube-link" id="youtube-link" href="https://www.youtube.com/watch?v=sB8_zYjxSGg" target="_blank" rel="noopener" style="display:none">Se a música não tocar, ouvir no YouTube</a>
+
+  <div class="rodape">
+    Feito com carinho especialmente para você.<br>
+    Ana Kelly ❤️
+  </div>
+</main>
+
+<script>
+function abrirSurpresa(){
+  document.getElementById("inicio").style.display="none";
+  document.getElementById("music-status").style.display="block";
+  document.getElementById("youtube-link").style.display="inline-block";
+
+  // O áudio é solicitado após o toque da pessoa, respeitando o bloqueio
+  // de reprodução automática usado por navegadores de celular.
+  document.getElementById("player").innerHTML =
+    '<iframe width="1" height="1" ' +
+    'src="https://www.youtube-nocookie.com/embed/sB8_zYjxSGg?autoplay=1&loop=1&playlist=sB8_zYjxSGg" ' +
+    'title="Pra Você Guardei o Amor — Nando Reis e Ana Cañas" ' +
+    'allow="autoplay; encrypted-media; picture-in-picture" ' +
+    'referrerpolicy="strict-origin-when-cross-origin"></iframe>';
+}
+
+function revelar(){
+  const mensagem=document.getElementById("surpresa");
+  mensagem.style.display="block";
+  mensagem.scrollIntoView({behavior:"smooth",block:"center"});
+}
+
+function criarCoracao(){
+  const coracao=document.createElement("div");
+  coracao.className="coracao";
+  coracao.textContent=Math.random()>.5?"❤️":"💕";
+  coracao.style.left=Math.random()*100+"vw";
+  coracao.style.animationDuration=(4+Math.random()*4)+"s";
+  coracao.style.fontSize=(14+Math.random()*20)+"px";
+  document.body.appendChild(coracao);
+  setTimeout(()=>coracao.remove(),8000);
+}
+setInterval(criarCoracao,650);
+</script>
+</body>
+</html>
